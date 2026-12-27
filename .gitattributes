@@ -1,0 +1,16 @@
+# Keep text files on LF in the repo and working tree.
+* text=auto eol=lf
+
+*.gd text
+*.tscn text
+*.godot text
+*.gdshader text
+*.svg text
+*.md text
+*.uid text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ctex binary

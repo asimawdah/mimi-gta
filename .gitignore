@@ -1,0 +1,25 @@
+# Godot 4 cache and local editor state
+.godot/
+/android/
+
+# Godot 3 leftover import folder
+.import/
+
+# Export artifacts and local presets
+export.cfg
+export_presets.cfg
+export/
+build/
+*.pck
+*.zip
+
+# Imported translations
+*.translation
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
